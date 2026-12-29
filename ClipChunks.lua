@@ -67,6 +67,7 @@ local C = {
 ["65687_description"]="422,1543,2731",
 ["65688_description"]="1186,2586",
 ["65689_description"]="1402",
+["65689_description_t2"]="1240",
 ["65690_description"]="1419",
 ["65691_completion"]="1311",
 ["65691_description"]="1233",

@@ -176,6 +176,7 @@ SpeakStoneSoundLengths_Pack_Dragonflight = {
     ["65688_progress.ogg"] = 5.32,
     ["65689_completion.ogg"] = 4.28,
     ["65689_description.ogg"] = 21.43,
+    ["65689_description_t2.ogg"] = 19.88,
     ["65689_progress.ogg"] = 1.51,
     ["65690_completion.ogg"] = 9.50,
     ["65690_description.ogg"] = 28.90,
